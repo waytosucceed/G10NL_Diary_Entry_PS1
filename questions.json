@@ -1,0 +1,67 @@
+{
+  "heading": "G10_Diary Entry",
+  "topics": [
+    {
+      "heading": "Diary Entry",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Complete the sentence:<br> During the storm, the sailors felt absolutely ________, drenched in cold rain and shivering as the ship tossed violently."],
+    "options": [
+      { "text": "Boisterous" },
+      { "text": "Wretched" },
+      { "text": "Abomination" },
+      { "text": "Reprehensible" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["What is the meaning of the idiom “Make short work of something”?"],
+    "options": [
+      { "text": "To complete a task quickly and efficiently" },
+      { "text": "To avoid doing a task by delaying it" },
+      { "text": "To ruin something through carelessness" },
+      { "text": "To think deeply before taking any action" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Complete the sentence:<br> The teacher found the student’s behaviour completely ________, as it showed disrespect for both classmates and school rules."],
+    "options": [
+      { "text": "Reprehensible" },
+      { "text": "Boisterous" },
+      { "text": "Wretched" },
+      { "text": "Abomination" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["What is the meaning of the word “Boisterous”?"],
+    "options": [
+      { "text": "Extremely unhappy or miserable" },
+      { "text": "Deserving strong punishment or criticism" },
+      { "text": "Loud, energetic, and unrestrained" },
+      { "text": "Something that causes disgust or hatred" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["Complete the sentence:<br> With five chapters to revise and only one evening left, you certainly ________, so you should start immediately."],
+    "options": [
+      { "text": "Make short work of something" },
+      { "text": "Wretched" },
+      { "text": "Have your work cut out for you" },
+      { "text": "Abomination" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
